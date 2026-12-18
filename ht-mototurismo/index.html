@@ -71,7 +71,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
 <p>O público pergunta o preço em todo post, mas os posts não mostram o que está incluído, e os anúncios mandam para o site em vez do WhatsApp. Já os concorrentes pequenos que mostram gente e o que está incluído alcançam de 2 a 3 vezes mais por seguidor.</p>
 <div class="figs">
 <div><b>12%</b><span>views por seguidor nos Reels da HT (mediana de 2.528 para 21,3 mil seguidores)</span></div>
-<div><b>42%</b><span>no perfil do Harley, o melhor alcance proporcional do nicho</span></div>
+<div><b>42%</b><span>no perfil do Harley, o melhor alcance proporcional do nicho; o Maurão vem em 3º, com 26%</span></div>
 <div><b>~37</b><span>anúncios ativos na Meta, quase todos com menos de 1.000 impressões</span></div>
 <div><b>14 de 26</b><span>buscas de cliente em que o site aparece na 1ª página do Google</span></div>
 </div>
@@ -92,7 +92,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
 <h2>O que fazer agora</h2>
 <ol>
 <li><b>Mostrar tudo o que está incluído, com os valores no direct.</b> O Reels "o que inclui nossa viagem de 13 dias" fez 519 mil views na Dolomits Harley Tour. Começar com Sturgis & Yellowstone: 12 dias, com moto, hotel, SUV, caminhão de apoio, guia, seguro e ingressos. Sem preço no post (ticket alto, com negociação); quem comentar STURGIS recebe os valores no direct.</li>
-<li><b>Pôr os dois rostos da HT na frente da câmera</b>: o Harley (@harleyengers, dono e fundador) conta a história e a experiência; o Maurão (@maurocostadaht, 10,1 mil seguidores, especialista em roteiros) mostra a estrada e tira dúvidas de roteiro. Sempre em collab com @htmototurismo, 1 ou 2 vídeos por semana.</li>
+<li><b>Pôr os dois rostos da HT na frente da câmera</b>: o Harley (@harleyengers, dono e fundador) conta a história e a experiência; o Maurão (@maurocostadaht, especialista em roteiros, 26% de views por seguidor, o 3º melhor do nicho) mostra a estrada e tira dúvidas de roteiro. Sempre em collab com @htmototurismo, 1 ou 2 vídeos por semana.</li>
 <li><b>Levar tudo para o WhatsApp</b>: palavra-chave nos comentários (STURGIS, ROTA66…), botão com o nome da viagem na mensagem e anúncios com destino no WhatsApp.</li>
 <li><b>Concentrar a verba</b> em 2 ou 3 viagens, a começar por Sturgis, em vez de ~37 anúncios pequenos.</li>
 <li><b>Usar a prova que ninguém tem</b>: desde 1997 e citada como "primeira parceira oficial da Harley-Davidson na América do Sul" no site da HD Brasil, depois de a HT confirmar como pode citar.</li>
@@ -106,6 +106,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
 <div class="card"><h3>O que funciona</h3>
 <ul>
 <li>Fundador em primeira pessoa, com cara de notícia: "Tem gente que acorda em hotel. Eu acordo aqui." (83,8 mil no @harleyengers).</li>
+<li>Maurão falando para a câmera: "Já pensou em fazer a Rota 66?" (42,2 mil no @maurocostadaht).</li>
 <li>Collab HT + Harley: o Motorhome EUA tem 69,7 mil, o recorde da conta, e os comentários pedem valores.</li>
 <li>Gente de verdade (casal na estrada, convidado com personalidade) passa de 9 mil.</li>
 </ul></div>
@@ -272,7 +273,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const bars=(rows,max,fmt)=>rows.map(r=>`<div class="bar${r.me?' me':''}"><span>${esc(r.n)}</span><i style="width:${Math.max(2,r.v/max*100)}%"></i><em>${fmt(r)}</em></div>`).join('');
-const reach=[{n:'@harleyengers (dono)',v:42,me:1},{n:'Dolomits',v:39},{n:"Cruiser's",v:21},{n:'Kalifa',v:19},{n:'HT',v:12,me:1},{n:'Caminhos',v:12},{n:'Mototour',v:5},{n:'MotoNomads',v:2.5},{n:'ROXMOTORS',v:2}];
+const reach=[{n:'@harleyengers (dono)',v:42,me:1},{n:'Dolomits',v:39},{n:'@maurocostadaht (Maurão)',v:26,me:1},{n:"Cruiser's",v:21},{n:'Kalifa',v:19},{n:'HT',v:12,me:1},{n:'Caminhos',v:12},{n:'Mototour',v:5},{n:'MotoNomads',v:2.5},{n:'ROXMOTORS',v:2}];
 document.getElementById('reach').innerHTML=bars(reach,42,r=>String(r.v).replace('.',',')+'%');
 const pd=[{n:'HT Sturgis',v:880,me:1},{n:'ROX Rota 66',v:806},{n:'Milwaukee R66',v:560},{n:"Cruiser's R66",v:555},{n:'EagleRider R66',v:542}];
 document.getElementById('perday').innerHTML=bars(pd,880,r=>r.v);
@@ -281,7 +282,7 @@ document.getElementById('serp').innerHTML=bars(serp,14,r=>r.v+' ('+r.t+')');
 const comp=[
 ['@dolomitsharleytour','Alpes de Harley (México)','9.477','3.666','39%','519 mil'],
 ['@harleyengers','Dono e fundador da HT','8.048','3.404','42%','83,8 mil',1],
-['@maurocostadaht','Maurão, roteiros da HT','10,1 mil','a medir','','',1],
+['@maurocostadaht','Maurão, roteiros da HT','10,1 mil','2.611','26%','45,4 mil',1],
 ["@cruisersmototurismo","Rota 66, Sturgis",'20,7 mil','4.397','21%','126 mil'],
 ['@kalifamototour','Rota 66','8.461','1.594','19%','16 mil'],
 ['@htmototurismo','EUA, Europa, mundo','21,3 mil','2.528','12%','69,7 mil',1],

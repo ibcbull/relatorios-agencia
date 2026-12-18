@@ -92,7 +92,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
 <h2>O que fazer agora</h2>
 <ol>
 <li><b>Mostrar tudo o que está incluído, com os valores no direct.</b> O Reels "o que inclui nossa viagem de 13 dias" fez 519 mil views na Dolomits Harley Tour. Começar com Sturgis & Yellowstone: 12 dias, com moto, hotel, SUV, caminhão de apoio, guia, seguro e ingressos. Sem preço no post (ticket alto, com negociação); quem comentar STURGIS recebe os valores no direct.</li>
-<li><b>Pôr o Harley na frente da câmera</b>, em collab entre @harleyengers e @htmototurismo, 1 ou 2 vídeos por semana.</li>
+<li><b>Pôr os dois rostos da HT na frente da câmera</b>: o Harley (@harleyengers, dono e fundador) conta a história e a experiência; o Maurão (@maurocostadaht, 10,1 mil seguidores, especialista em roteiros) mostra a estrada e tira dúvidas de roteiro. Sempre em collab com @htmototurismo, 1 ou 2 vídeos por semana.</li>
 <li><b>Levar tudo para o WhatsApp</b>: palavra-chave nos comentários (STURGIS, ROTA66…), botão com o nome da viagem na mensagem e anúncios com destino no WhatsApp.</li>
 <li><b>Concentrar a verba</b> em 2 ou 3 viagens, a começar por Sturgis, em vez de ~37 anúncios pequenos.</li>
 <li><b>Usar a prova que ninguém tem</b>: desde 1997 e citada como "primeira parceira oficial da Harley-Davidson na América do Sul" no site da HD Brasil, depois de a HT confirmar como pode citar.</li>
@@ -229,11 +229,11 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
 </div></section>
 
 <section class="alt" id="plano"><div class="w">
-<h2>Plano: "você só pilota", contado pelo Harley, com Sturgis como âncora</h2>
+<h2>Plano: "você só pilota", contado pelo Harley e pelo Maurão, com Sturgis como âncora</h2>
 <p><b>Posicionamento proposto:</b> Desde 1997, a HT leva harleyros brasileiros às estradas mais famosas do mundo com tudo resolvido e com quem já fez o caminho: você só pilota.</p>
 <h3>Campanha Sturgis & Yellowstone 2027 (06 a 17/08)</h3>
 <div class="steps">
-<div><b>Janeiro</b>Aquecer: "Sturgis em 5 estradas", Harley conta o que é Sturgis, palavra-chave STURGIS e lembrete do visto.</div>
+<div><b>Janeiro</b>Aquecer: "Sturgis em 5 estradas", Harley conta o que é Sturgis, Maurão mostra o roteiro dia a dia, palavra-chave STURGIS e lembrete do visto.</div>
 <div><b>Fevereiro a abril</b>Vender: "O que vai no pacote de Sturgis", valores no direct, conteúdo para a garupa, depoimentos.</div>
 <div><b>Maio e junho</b>Última chamada com o prazo real do grupo; "últimas vagas" só se for verdade.</div>
 <div><b>Agosto</b>Cobertura ao vivo e abertura da lista de Sturgis 2028.</div>
@@ -272,7 +272,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const bars=(rows,max,fmt)=>rows.map(r=>`<div class="bar${r.me?' me':''}"><span>${esc(r.n)}</span><i style="width:${Math.max(2,r.v/max*100)}%"></i><em>${fmt(r)}</em></div>`).join('');
-const reach=[{n:'@harleyengers',v:42,me:1},{n:'Dolomits',v:39},{n:"Cruiser's",v:21},{n:'Kalifa',v:19},{n:'HT',v:12,me:1},{n:'Caminhos',v:12},{n:'Mototour',v:5},{n:'MotoNomads',v:2.5},{n:'ROXMOTORS',v:2}];
+const reach=[{n:'@harleyengers (dono)',v:42,me:1},{n:'Dolomits',v:39},{n:"Cruiser's",v:21},{n:'Kalifa',v:19},{n:'HT',v:12,me:1},{n:'Caminhos',v:12},{n:'Mototour',v:5},{n:'MotoNomads',v:2.5},{n:'ROXMOTORS',v:2}];
 document.getElementById('reach').innerHTML=bars(reach,42,r=>String(r.v).replace('.',',')+'%');
 const pd=[{n:'HT Sturgis',v:880,me:1},{n:'ROX Rota 66',v:806},{n:'Milwaukee R66',v:560},{n:"Cruiser's R66",v:555},{n:'EagleRider R66',v:542}];
 document.getElementById('perday').innerHTML=bars(pd,880,r=>r.v);
@@ -280,7 +280,8 @@ const serp=[{n:'ROXMOTORS',v:14,t:8},{n:'HT',v:14,t:6,me:1},{n:'EagleRider',v:9,
 document.getElementById('serp').innerHTML=bars(serp,14,r=>r.v+' ('+r.t+')');
 const comp=[
 ['@dolomitsharleytour','Alpes de Harley (México)','9.477','3.666','39%','519 mil'],
-['@harleyengers','Fundador da HT','8.048','3.404','42%','83,8 mil',1],
+['@harleyengers','Dono e fundador da HT','8.048','3.404','42%','83,8 mil',1],
+['@maurocostadaht','Maurão, roteiros da HT','10,1 mil','a medir','','',1],
 ["@cruisersmototurismo","Rota 66, Sturgis",'20,7 mil','4.397','21%','126 mil'],
 ['@kalifamototour','Rota 66','8.461','1.594','19%','16 mil'],
 ['@htmototurismo','EUA, Europa, mundo','21,3 mil','2.528','12%','69,7 mil',1],
